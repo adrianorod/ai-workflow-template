@@ -1,0 +1,23 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "permission": {
+    "skill": {
+      "*": "allow"
+    }
+  },
+  "skills": {
+    "paths": [
+      "./.agents/skills"
+    ]
+  },
+  "plugin": [
+    "./.opencode/plugins/workflow-context.mjs"
+  ],
+  "mcp": {
+    "notion": {
+      "type": "remote",
+      "url": "https://mcp.notion.com/mcp",
+      "enabled": true
+    }
+  }
+}

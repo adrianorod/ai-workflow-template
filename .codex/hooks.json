@@ -1,0 +1,17 @@
+{
+  "user-prompt-submit": [
+    {
+      "matcher": ".*",
+      "hooks": [
+        {
+          "type": "command",
+          "command": [
+            "node",
+            "[PATH_TO_YOUR_PROJECT]/.agents/hooks/adapters/codex-user-prompt.mjs"
+          ],
+          "timeout": 2000
+        }
+      ]
+    }
+  ]
+}

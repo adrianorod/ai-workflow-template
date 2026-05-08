@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "hooks": {
+    "userPromptSubmitted": [
+      {
+        "type": "command",
+        "bash": "node .agents/hooks/adapters/copilot-user-prompt.mjs",
+        "powershell": "node .agents/hooks/adapters/copilot-user-prompt.mjs",
+        "timeoutSec": 2
+      }
+    ]
+  }
+}
